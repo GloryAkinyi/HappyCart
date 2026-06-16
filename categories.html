@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HappyCart - Categories</title>
+
+<link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+<script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+
+<style>
+
+body{
+    background:#f8f9fa;
+}
+
+/* Navbar */
+.navbar-brand{
+    font-size:30px;
+    font-weight:bold;
+    color:#ff6600 !important;
+}
+
+/* Carousel */
+.carousel-item img{
+    height:500px;
+    object-fit:cover;
+}
+
+/* Section Title */
+.section-title{
+    text-align:center;
+    margin:50px 0 30px;
+    font-weight:bold;
+}
+
+/* Category Cards */
+.category-card{
+    border:none;
+    border-radius:15px;
+    overflow:hidden;
+    transition:0.4s;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.category-card:hover{
+    transform:translateY(-10px);
+}
+
+.category-card img{
+    height:250px;
+    object-fit:cover;
+}
+
+.btn-cart{
+    background:#ff6600;
+    color:white;
+    border:none;
+}
+
+.btn-cart:hover{
+    background:#e65c00;
+    color:white;
+}
+
+/* Footer */
+.footer{
+    background:#212529;
+    color:white;
+    padding:20px;
+    text-align:center;
+    margin-top:50px;
+}
+
+.hero-text{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    color:white;
+    text-align:center;
+    background:rgba(0,0,0,0.5);
+    padding:20px;
+    border-radius:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<div class="container">
+<a class="navbar-brand" href="#">HappyCart</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item">
+<a class="nav-link active" href="#">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">Categories</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">Products</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">Contact</a>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- Hero Carousel -->
+<div id="demo" class="carousel slide" data-bs-ride="carousel">
+
+<div class="carousel-indicators">
+<button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+<button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+<button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+</div>
+
+<div class="carousel-inner">
+
+<div class="carousel-item active">
+<img src="assets/car1.jpeg" class="d-block w-100">
+<div class="hero-text">
+<h1>Welcome to HappyCart</h1>
+<p>Shop Smart, Live Better</p>
+</div>
+</div>
+
+<div class="carousel-item">
+<img src="assets/car2.jpeg" class="d-block w-100">
+<div class="hero-text">
+<h1>Latest Electronics</h1>
+<p>Discover Amazing Deals</p>
+</div>
+</div>
+
+<div class="carousel-item">
+<img src="assets/car3.jpeg" class="d-block w-100">
+<div class="hero-text">
+<h1>Everything You Need</h1>
+<p>At One Convenient Store</p>
+</div>
+</div>
+
+</div>
+
+<button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+<span class="carousel-control-prev-icon"></span>
+</button>
+
+<button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+<span class="carousel-control-next-icon"></span>
+</button>
+
+</div>
+
+<!-- Categories Section -->
+<div class="container">
+
+<h2 class="section-title">Shop By Category</h2>
+
+<div class="row g-4">
+
+<!-- Toys -->
+<div class="col-md-4">
+<div class="card category-card">
+<img src="assets/toys.jpg" class="card-img-top">
+<div class="card-body text-center">
+<h4>Toys & Games</h4>
+<p>Fun and educational toys for children of all ages.</p>
+<button class="btn btn-cart">Shop Now</button>
+</div>
+</div>
+</div>
+
+<!-- Electronics -->
+<div class="col-md-4">
+<div class="card category-card">
+<img src="assets/electronics.jpg" class="card-img-top">
+<div class="card-body text-center">
+<h4>Electronics</h4>
+<p>Phones, laptops, accessories and smart gadgets.</p>
+<button class="btn btn-cart">Shop Now</button>
+</div>
+</div>
+</div>
+
+<!-- Kitchen -->
+<div class="col-md-4">
+<div class="card category-card">
+<img src="assets/kitchen.jpg" class="card-img-top">
+<div class="card-body text-center">
+<h4>Kitchenware</h4>
+<p>Modern cooking and dining essentials for your home.</p>
+<button class="btn btn-cart">Shop Now</button>
+</div>
+</div>
+</div>
+
+<!-- Fashion -->
+<div class="col-md-4">
+<div class="card category-card">
+<img src="assets/fashion.jpg" class="card-img-top">
+<div class="card-body text-center">
+<h4>Fashion</h4>
+<p>Trendy clothing, shoes and accessories.</p>
+<button class="btn btn-cart">Shop Now</button>
+</div>
+</div>
+</div>
+
+<!-- Furniture -->
+<div class="col-md-4">
+<div class="card category-card">
+<img src="assets/furniture.jpg" class="card-img-top">
+<div class="card-body text-center">
+<h4>Furniture</h4>
+<p>Modern furniture to transform your living space.</p>
+<button class="btn btn-cart">Shop Now</button>
+</div>
+</div>
+</div>
+
+<!-- Beauty -->
+<div class="col-md-4">
+<div class="card category-card">
+<img src="assets/beauty.jpg" class="card-img-top">
+<div class="card-body text-center">
+<h4>Beauty Products</h4>
+<p>Cosmetics and skincare products from top brands.</p>
+<button class="btn btn-cart">Shop Now</button>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- Why Shop With Us -->
+<div class="container mt-5">
+
+<div class="row text-center">
+
+<div class="col-md-4">
+<h3>🚚 Fast Delivery</h3>
+<p>Get your orders delivered quickly and safely.</p>
+</div>
+
+<div class="col-md-4">
+<h3>💳 Secure Payments</h3>
+<p>Multiple safe and trusted payment methods.</p>
+</div>
+
+<div class="col-md-4">
+<h3>⭐ Quality Products</h3>
+<p>We provide only high-quality products.</p>
+</div>
+
+</div>
+
+</div>
+
+<!-- Footer -->
+<div class="footer">
+<h5>HappyCart E-Commerce</h5>
+<p>© 2026 All Rights Reserved</p>
+</div>
+
+</body>
+</html>

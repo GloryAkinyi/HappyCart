@@ -1,0 +1,34 @@
+h1{
+
+    text-align: center;
+    text-decoration: underline;
+
+}
+
+
+#shipping{
+
+    color: rgb(241, 9, 9);
+}
+
+#paragraph1{
+
+    font-weight: bolder;
+}
+
+.main{
+    font-style: italic;
+}
+
+#membership{
+    background-color: aqua;
+    margin: 100px;
+    padding: 30px;
+    border-radius: 20px;
+}
+
+
+#services{
+    display: flex;
+}
+
